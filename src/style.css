@@ -85,11 +85,11 @@
 @media(max-width:1000px){.course-banner-copy{padding:40px 9%}.course-banner-copy h2{font-size:43px}.course-banner-copy>p{font-size:14px}.course-banner,.course-banner-image{min-height:480px}.course-signoff{font-size:12px}.course-options{gap:18px}.course-options>article{padding:28px 22px}.course-options h2{font-size:26px}}
 @media(max-width:599px){.course-banner{display:flex;flex-direction:column;min-height:0}.course-banner-image{min-height:0;height:285px}.course-banner-image>img{object-position:center 42%}.course-photo-label{font-size:7px;bottom:19px;left:24px}.course-banner-copy{padding:35px 8% 39px}.course-banner-copy .eyebrow{font-size:8px;letter-spacing:1.6px}.course-banner-copy h2{font-size:43px;letter-spacing:-1px;margin:16px 0 18px}.course-banner-copy>p{font-size:14px;margin-bottom:22px}.course-banner-copy .primary{font-size:13px}.course-signoff{font-size:13px;max-width:270px;margin-top:22px}.courses-intro h1{font-size:47px}.courses-intro .eyebrow{font-size:8px}.courses-intro>p{font-size:14px}.course-options{grid-template-columns:1fr;gap:20px}.course-options>article{padding:30px}.course-options h2{font-size:30px}}
 
-/* Identidad DianaLy: logo y formas suaves, en línea con el admin. */
+/* Identidad DianaLy: logo vectorial sin fondo. */
 .wordmark{display:inline-flex;flex-shrink:0;line-height:0;letter-spacing:0}
-.wordmark img{width:76px;height:76px;border-radius:18px;object-fit:cover;background:var(--logo-bg);box-shadow:0 0 0 1px #00000008}
-.footer-top .wordmark img{width:104px;height:104px;border-radius:22px}
-.mobile-menu .wordmark img{width:54px;height:54px;border-radius:14px}
+.wordmark img{height:66px;width:auto}
+.footer-top .wordmark img{height:84px}
+.mobile-menu .wordmark img{height:46px}
 .primary{border-radius:10px;font-weight:600}
 .outline{border-radius:10px;background:#fff}
 .quick-add{border-radius:10px;border-color:var(--line)}
@@ -108,7 +108,16 @@
 .favorite{box-shadow:0 1px 4px #342a2c14}
 .desktop-nav a:hover,.desktop-nav button:hover{color:var(--wine)}
 .text-link{border-bottom-color:var(--rose-mid)}
-@media(max-width:800px){.wordmark img{width:60px;height:60px;border-radius:15px}.footer-top .wordmark img{width:84px;height:84px}}
-@media(max-width:560px){.wordmark img{width:54px;height:54px;border-radius:14px}}
+@media(max-width:800px){.wordmark img{height:52px}.footer-top .wordmark img{height:70px}
+.main-header{display:grid;grid-template-columns:1fr auto 1fr;justify-content:initial}
+.main-header>.mobile-toggle{justify-self:start}.main-header>.wordmark{justify-self:center}.main-header>.header-actions{justify-self:end}}
+@media(max-width:560px){.wordmark img{height:44px}}
+.menu-categories{border-top:0;border-bottom:1px solid var(--line);padding:0;font-size:14px}
+.menu-categories>summary{padding:18px 25px}
+.menu-categories>summary svg{transition:transform .2s;color:var(--muted)}
+.menu-categories[open]>summary svg{transform:rotate(180deg)}
+.menu-categories[open]>summary{color:var(--wine)}
+.menu-categories>a{display:flex;justify-content:space-between;align-items:center;padding:13px 25px 13px 40px;font-size:14px;color:var(--muted);background:var(--cream)}
+.menu-categories>a+a{border-top:1px solid var(--line)}
 .header{background:#fff;box-shadow:0 1px 0 var(--line)}
 .shopping-benefits{background:#fdf6f7}
